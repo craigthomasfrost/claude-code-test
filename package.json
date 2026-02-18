@@ -1,0 +1,20 @@
+{
+  "name": "zendesk-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for querying Zendesk tickets",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:23735/git/craigthomasfrost/claude-code-test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "zod": "^4.3.6"
+  }
+}
